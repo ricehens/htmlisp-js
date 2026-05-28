@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>HTMLisp demo</title>
+</head>
+<body>
+	<div id="entry"></div>
+	<script src="htmlisp.js"></script>
+	<script>
+		let count = 0;
+		const counter = refresh => $('div')
+			($('p') (`Count: ${count}`))
+			($('button')
+				('Increment counter')
+				('click', () => {
+					count++;
+					refresh();
+				}));
+
+		const app = refresh => $('div')
+			($('h1') ('HTMLisp demo'))
+				($('p') ('My first paragraph'))
+				($('a')
+					('href', 'https://ericshen.net')
+					('Website'))
+				($('p')
+					('Click me')
+					('click', () => alert('Hello, world!')))
+				(counter(refresh));
+
+		mount(entry, app);
+	</script>
+</body>
+</html>
