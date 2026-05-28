@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-	<title>HTMLisp demo</title>
+	<title>HTMLisp.js demo</title>
 </head>
 <body>
 	<div id="entry"></div>
@@ -18,15 +18,15 @@
 				}));
 
 		const app = refresh => $('div')
-			($('h1') ('HTMLisp demo'))
-				($('p') ('My first paragraph'))
-				($('a')
-					('href', 'https://ericshen.net')
-					('Website'))
-				($('p')
-					('Click me')
-					('click', () => alert('Hello, world!')))
-				(counter(refresh));
+			($('h1') ('HTMLisp.js demo'))
+			($('p') ('My first paragraph'))
+			($('a')
+				('href', 'https://ericshen.net')
+				('Website'))
+			($('p')
+				('Click me')
+				('click', () => alert('Hello, world!')))
+			(counter(refresh));
 
 		mount(entry, app);
 	</script>
